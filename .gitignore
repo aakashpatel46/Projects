@@ -1,0 +1,5 @@
+# Ignore virtual environment
+ve/
+
+# Ignore dependency list
+requirements.txt
